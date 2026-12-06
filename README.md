@@ -7,6 +7,14 @@ Model: Opus 5.5 | Context: 629.8k | ⎇ main | (+19,-6) | Cost: $12.35
 Session: 25.0% | Resets: 1h 58m | Weekly: 31.4% | Weekly resets: 5d 18h 53m
 ```
 
+![The status line in Claude Code: model, context size, git branch, uncommitted line changes, cost, and session / weekly usage with reset times](screenshots/statusline.jpg)
+
+Set `CC_STATUSLINE_LANG=zh` for Chinese labels:
+
+![Chinese labels](screenshots/statusline-zh.jpg)
+
+*(Screenshots are the script's real output, fed with a demo input.)*
+
 ## Why
 
 Status lines run on every refresh of every open session. With a dozen sessions open, a Node-based status line that boots a multi-megabyte bundle and runs `git diff` each time can eat whole CPU cores.
